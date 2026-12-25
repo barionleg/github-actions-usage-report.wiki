@@ -8,6 +8,9 @@ localt:  H:\Users\**\AppData\Local\Memory\
 
 ## CAuCASCii gencode remembærung InGeniEurOpPA.S. & InGeniEurOmmA.S.C.i.I.
 
+[<img width="676" height="479" alt="image" src="https://github.com/user-attachments/assets/1258ef41-8cce-4472-9343-e52c58492337" />
+](https://app.timelyapp.com/1149052/welcome/project-setup)
+
 
 [marketplace_Apps_timely-time-tracking-and-planning](https://github.com/marketplace/timely-time-tracking-and-planning)
 
