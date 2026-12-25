@@ -1,6 +1,8 @@
 [Welcome to the github-actions-usage-report wiki!](https://github.com/barionleg/github-actions-usage-report/wiki/Home/)
 
-lokalt: H:\Users\***\Documents_A_K\GitHub\Metered usage statistic\barionleg
+lokalt_1:  G:\Clones_github\github-actions-usage-report\github-actions-usage-report-main
+
+lokalt_2: H:\Users\***\Documents_A_K\GitHub\Metered usage statistic\
 
 fixed for my own usage
 
