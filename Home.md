@@ -10,6 +10,7 @@ fixed for my own usage
 
 https://barionleg.github.io/github-actions-usage-report/?groupBy=sku
 
+<img width="946" height="472" alt="image" src="https://github.com/user-attachments/assets/11cc776b-f2cb-4bf9-a30d-fe9c922c1264" />
 
 
 https://barionleg.github.io/github-actions-usage-report/?tab=table
