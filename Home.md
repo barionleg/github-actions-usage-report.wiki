@@ -16,3 +16,17 @@ https://barionleg.github.io/github-actions-usage-report/?groupBy=sku
 https://barionleg.github.io/github-actions-usage-report/?tab=table
 
 <img width="928" height="531" alt="image" src="https://github.com/user-attachments/assets/c4624d39-601c-4224-8d67-21ce38fe920a" />
+
+
+# select by year & your github organisations, in my case: Aibolem, Composarc, ibanknatoprad, uoxyc
+
+### OBS! leider only actual year & a part of past year are possible to detalise
+
+https://barionleg.github.io/github-actions-usage-report/?groupBy=organization
+
+<img width="943" height="539" alt="image" src="https://github.com/user-attachments/assets/c1537880-094c-4713-965a-d5073eefb91a" />
+<img width="945" height="539" alt="image" src="https://github.com/user-attachments/assets/62413442-536b-4341-9938-5a6e4f06cbcd" />
+<img width="949" height="539" alt="image" src="https://github.com/user-attachments/assets/e9391dc1-27ab-42e5-95a9-d199dcb21121" />
+
+
+
