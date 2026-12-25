@@ -27,6 +27,9 @@ https://barionleg.github.io/github-actions-usage-report/?groupBy=organization
 <img width="943" height="539" alt="image" src="https://github.com/user-attachments/assets/c1537880-094c-4713-965a-d5073eefb91a" />
 <img width="945" height="539" alt="image" src="https://github.com/user-attachments/assets/62413442-536b-4341-9938-5a6e4f06cbcd" />
 <img width="949" height="539" alt="image" src="https://github.com/user-attachments/assets/e9391dc1-27ab-42e5-95a9-d199dcb21121" />
+<img width="943" height="230" alt="image" src="https://github.com/user-attachments/assets/f0437f87-a035-4d77-ac33-7825d6ba6e42" />
+
+
 
 
 
