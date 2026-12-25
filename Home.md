@@ -57,3 +57,4 @@ temphiicsad3e.js absolutment remembærung från genCi
 (it not only Tid = Time, but also Spectrum Temperature etc, wich gives to outher observer possibility, when he/she/hen metter it on surface wich are in billion light years, or simply very faraway, so we, they too, because it came from out there, and we/they understand on wich evolutionary or devalvationary stages they are we/they, like TERRA OR earz NOW are on the way to achive Venus 400°© warmung & even go to first place, because people deside ignore genetic expirience and use falsificated paper "evidences" ... like histery called "history" by inkvisicioners and I know them all! ... накольщику дали гард миллиард, чтоб найти такого нужногО человека стакими генами и денами 🦔 ... это до похищения меня Пивнёнком? или ёбрионком? да, да, что то помню, выплыв из трубы, головастиком помню плавал во рту контрабандистки, а потом все те врачи итп ...) 
 
 
+IRAgΛᲘ вB МÆРЗСКИЙჼ  (იh_აგლი ვებ მერზსკიბ)
