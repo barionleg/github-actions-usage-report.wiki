@@ -1,5 +1,11 @@
 # [timely-time-tracking-and-planning](https://github.com/barionleg/github-actions-usage-report/wiki/timely%E2%80%90time%E2%80%90tracking%E2%80%90and%E2%80%90planning)
 
+
+<img width="256" height="256" alt="6" src="https://github.com/user-attachments/assets/38e31e7b-ab37-461d-a6b8-8e6c7b593cb9" />
+
+
+localt:  H:\Users\**\AppData\Local\Memory\
+
 ## CAuCASCii gencode remembærung InGeniEurOpPA.S. & InGeniEurOmmA.S.C.i.I.
 
 
