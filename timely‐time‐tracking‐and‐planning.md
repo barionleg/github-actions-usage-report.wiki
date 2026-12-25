@@ -1,0 +1,34 @@
+# [timely-time-tracking-and-planning](https://github.com/barionleg/browser-wakatime/wiki/marketplace_Apps_timely%E2%80%90time%E2%80%90tracking%E2%80%90and%E2%80%90planning)
+
+
+[marketplace_Apps_timely-time-tracking-and-planning](https://github.com/marketplace/timely-time-tracking-and-planning)
+
+https://github.com/marketplace/timely-time-tracking-and-planning
+
+<img width="1765" height="1262" alt="image" src="https://github.com/user-attachments/assets/6290e0e1-82e4-4d47-ab98-49ed18d4b54d" />
+
+Timely automatically tracks all the time you spend in web and desktop apps to produce a flawless digital memory of your work day. By removing dependence on manual timers, Timely offers accurate time reporting with minimal effort. Teams can focus fully on their work knowing every billable hour is being recorded. Automatically tracked data stays secure and private to each individual.
+
+Analyze time spent in GitHub
+Timely breaks down GitHub events for a granular view of development work. For each automatic “memory”, you can see pushed commits, comments on pull requests and issues, review comments, branch and tag creation, and changes to pull request status.
+
+Bill accurately for all project work
+...Not just the bits you remember. With an objective automatic record of work activity, you can bill clients honestly for all your work. No guesstimation or underselling; even commonly missed billable hours spent on client communication are captured.
+
+Understand how you work
+Timely provides rich insight for addressing productivity, efficiency and profitability. See exactly how long you spend on different projects and tasks, how much you’ve earned, where effort and budget goes, and where you get distracted.
+
+
+___
+___
+
+Timely ავტომატურად აკონტროლებს თქვენს მიერ ვებ და დესკტოპ აპლიკაციებში გატარებულ მთელ დროს, რათა შექმნას თქვენი სამუშაო დღის უნაკლო ციფრული მეხსიერება. ხელით ტაიმერებზე დამოკიდებულების მოხსნით, Timely გთავაზობთ ზუსტ დროის ანგარიშგებას მინიმალური ძალისხმევით. გუნდებს შეუძლიათ სრულად კონცენტრირება მოახდინონ თავიანთ სამუშაოზე იმის ცოდნით, რომ ყოველი გადასახდელი საათი ფიქსირდება. ავტომატურად თვალყურის დევნების მონაცემები დაცული და კონფიდენციალური რჩება თითოეული ინდივიდისთვის.
+
+GitHub-ში გატარებული დროის ანალიზი.
+Timely აანალიზებს GitHub-ის მოვლენებს, რაც უზრუნველყოფს განვითარების სამუშაოს დეტალურ ხედვას. თითოეული ავტომატური „მეხსიერებისთვის“ შეგიძლიათ იხილოთ pushed commits, კომენტარები pull requests-სა და პრობლემებზე, კომენტარების გადახედვა, განშტოებისა და ტეგების შექმნა და pull request-ის სტატუსის ცვლილებები.
+
+ზუსტად შეადგინეთ ანგარიში პროექტის ყველა სამუშაოსთვის
+... და არა მხოლოდ იმ ნაწილებისთვის, რომლებიც გახსოვთ. სამუშაო აქტივობის ობიექტური ავტომატური ჩანაწერის საშუალებით, თქვენ შეგიძლიათ კლიენტებს გულწრფელად გაუგზავნოთ ანგარიში თქვენი ყველა სამუშაოსთვის. არანაირი ვარაუდი ან დაბალი ფასი; აღირიცხება კლიენტებთან კომუნიკაციისთვის დახარჯული ხშირად გამოტოვებული საათებიც კი.
+
+გაიგეთ, თუ როგორ მუშაობთ.
+Timely გთავაზობთ მდიდარ ინფორმაციას პროდუქტიულობის, ეფექტურობისა და მომგებიანობის შესახებ. ზუსტად ნახეთ, რამდენ დროს ხარჯავთ სხვადასხვა პროექტებსა და დავალებებზე, რამდენი გამოიმუშავეთ, სად მიდის ძალისხმევა და ბიუჯეტი და სად იფანტებით ყურადღება.
