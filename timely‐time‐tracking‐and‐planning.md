@@ -11,6 +11,9 @@ localt:  H:\Users\**\AppData\Local\Memory\
 [<img width="676" height="479" alt="image" src="https://github.com/user-attachments/assets/1258ef41-8cce-4472-9343-e52c58492337" />
 ](https://app.timelyapp.com/1149052/welcome/project-setup)
 
+### [video description](https://share.vidyard.com/watch/exrjVcsv2XVY6ahf1Pgf3N)
+
+<img width="865" height="526" alt="image" src="https://github.com/user-attachments/assets/32c39753-0e57-4930-90cd-91346ad8d5c6" />
 
 [marketplace_Apps_timely-time-tracking-and-planning](https://github.com/marketplace/timely-time-tracking-and-planning)
 
