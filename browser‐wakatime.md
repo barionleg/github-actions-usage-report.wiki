@@ -3,6 +3,9 @@
 
 https://chromewebstore.google.com/detail/wakatime/jnbbnacmeggbgdjgaoojpmhdlkkpblgi
 
+<img width="338" height="390" alt="image" src="https://github.com/user-attachments/assets/ea926f6d-b7a5-40bf-9989-f29e500b2024" />
+
+
 <img width="947" height="507" alt="image" src="https://github.com/user-attachments/assets/377646fb-f8f9-4924-b6b5-158f3f6e486c" />
 
 
