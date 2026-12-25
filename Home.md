@@ -40,10 +40,18 @@ https://barionleg.github.io/github-actions-usage-report/?groupBy=organization
 # ibanknatoprad
 
 <img width="947" height="539" alt="image" src="https://github.com/user-attachments/assets/12e544e8-0e5e-4b0a-a0a7-53338de1880d" />
+<img width="911" height="537" alt="image" src="https://github.com/user-attachments/assets/e611355a-f452-4d0c-980d-ef55e8a97dab" />
+<img width="944" height="539" alt="image" src="https://github.com/user-attachments/assets/f2777296-cdcd-4eb4-a5b5-ee7bcf826e9a" />
 
 
 # uoxyc
 
 <img width="943" height="538" alt="image" src="https://github.com/user-attachments/assets/527ec649-5a8b-4706-a18b-4f4e140e1129" />
+<img width="943" height="539" alt="image" src="https://github.com/user-attachments/assets/4ca5a845-5b8a-4694-af70-a3dd4fc11a3b" />
+<img width="946" height="428" alt="image" src="https://github.com/user-attachments/assets/969cf837-8c8f-45d1-9f3c-25650077e508" />
 
+temphiicsad3e.js = Universal so called time, but it could be a new messurment TEMPh_IiCSAd3e (templicsa 3de)
 
+temphiicsad3e.js absolutment remembærung från genCi
+
+(it not only Tid = Time, but also Spectrum Temperature etc, wich gives to outher observer possibility, when he/she/hen metter it on surface wich are in billion light years, or simply very faraway, so we, they too, because it came from out there, and we/they understand on wich evolutionary or devalvationary stages they are we/they, like TERRA OR earz NOW are on the way to achive Venus 400°© warmung & even go to first place, because people deside ignore genetic expirience and use falsificated paper "evidences" ... like histery called "history" by inkvisicioners and I know them all! ) 
