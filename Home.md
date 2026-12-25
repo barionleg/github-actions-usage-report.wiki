@@ -39,6 +39,7 @@ https://barionleg.github.io/github-actions-usage-report/?groupBy=organization
 
 # ibanknatoprad
 
+<img width="947" height="539" alt="image" src="https://github.com/user-attachments/assets/12e544e8-0e5e-4b0a-a0a7-53338de1880d" />
 
 
 # uoxyc
